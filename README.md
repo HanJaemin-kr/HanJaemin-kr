@@ -55,10 +55,11 @@ education: "M.S. in EECS, University of Ulsan (GPA 4.19 / 4.5)"
 현업에서 쓰는 도구(Grafana, InfluxDB 클라이언트, Industry 4.0 디지털 트윈 표준 AAS/BaSyx)의 버그와 기능을 직접 고쳐 업스트림에 기여하고 있습니다.
 
 <!-- OSS:START -->
-![PRs](https://img.shields.io/badge/PRs-8-22C55E?style=flat-square) ![Merged](https://img.shields.io/badge/Merged-3-16A34A?style=flat-square) ![Repos](https://img.shields.io/badge/Repos-5-065F46?style=flat-square)
+![PRs](https://img.shields.io/badge/PRs-9-22C55E?style=flat-square) ![Merged](https://img.shields.io/badge/Merged-3-16A34A?style=flat-square) ![Repos](https://img.shields.io/badge/Repos-5-065F46?style=flat-square)
 
 | Project | Pull Request | Status |
 |---|---|---|
+| [grafana/grafana](https://github.com/grafana/grafana) | [#139038](https://github.com/grafana/grafana/pull/139038) Transformations: Keep frames that a field calculation cannot use | Open |
 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | [#2222](https://github.com/tradingview/lightweight-charts/pull/2222) Fix overlapping primitive time-axis labels | Open |
 | [grafana/plugin-tools](https://github.com/grafana/plugin-tools) | [#3116](https://github.com/grafana/plugin-tools/pull/3116) fix(create-plugin): use production React transform in rspack dev builds | Merged |
 | [eclipse-basyx/basyx-aas-web-ui](https://github.com/eclipse-basyx/basyx-aas-web-ui) | [#1590](https://github.com/eclipse-basyx/basyx-aas-web-ui/pull/1590) Prefer configured endpoint in multi-endpoint AAS descriptors | Open |
