@@ -81,6 +81,7 @@ education: "M.S. in EECS, University of Ulsan (GPA 4.19 / 4.5)"
 
 | Project | Description |
 |---|---|
+| [dev-archive](https://github.com/HanJaemin-kr/dev-archive) | HTML |
 | [Industrial-AI](https://github.com/HanJaemin-kr/Industrial-AI) | Industrial-AI |
 | [Study_Projects](https://github.com/HanJaemin-kr/Study_Projects) | Study&#95;Projects |
 | [StylishCode](https://github.com/HanJaemin-kr/StylishCode) | Storage created to master coding |
