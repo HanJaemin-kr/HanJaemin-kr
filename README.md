@@ -55,7 +55,7 @@ education: "M.S. in EECS, University of Ulsan (GPA 4.19 / 4.5)"
 현업에서 쓰는 도구(Grafana, InfluxDB 클라이언트, Industry 4.0 디지털 트윈 표준 AAS/BaSyx)의 버그와 기능을 직접 고쳐 업스트림에 기여하고 있습니다.
 
 <!-- OSS:START -->
-![PRs](https://img.shields.io/badge/PRs-9-22C55E?style=flat-square) ![Merged](https://img.shields.io/badge/Merged-3-16A34A?style=flat-square) ![Repos](https://img.shields.io/badge/Repos-5-065F46?style=flat-square)
+![PRs](https://img.shields.io/badge/PRs-9-22C55E?style=flat-square) ![Merged](https://img.shields.io/badge/Merged-4-16A34A?style=flat-square) ![Repos](https://img.shields.io/badge/Repos-5-065F46?style=flat-square)
 
 | Project | Pull Request | Status |
 |---|---|---|
@@ -66,7 +66,7 @@ education: "M.S. in EECS, University of Ulsan (GPA 4.19 / 4.5)"
 | [eclipse-basyx/basyx-aas-web-ui](https://github.com/eclipse-basyx/basyx-aas-web-ui) | [#1589](https://github.com/eclipse-basyx/basyx-aas-web-ui/pull/1589) Improve guidance for BaSyx connection failures | Merged |
 | [eclipse-basyx/basyx-aas-web-ui](https://github.com/eclipse-basyx/basyx-aas-web-ui) | [#1588](https://github.com/eclipse-basyx/basyx-aas-web-ui/pull/1588) Fix bank account deletion in Company Data Portal | Merged |
 | [node-influx/node-influx](https://github.com/node-influx/node-influx) | [#790](https://github.com/node-influx/node-influx/pull/790) Support shard group duration in retention policies | Open |
-| [node-influx/node-influx](https://github.com/node-influx/node-influx) | [#789](https://github.com/node-influx/node-influx/pull/789) Fix ping requests with configured base paths | Open |
+| [node-influx/node-influx](https://github.com/node-influx/node-influx) | [#789](https://github.com/node-influx/node-influx/pull/789) Fix ping requests with configured base paths | Merged |
 | [grafana/grafana](https://github.com/grafana/grafana) | [#137544](https://github.com/grafana/grafana/pull/137544) BarGaugePanel: Scale bars using counter deltas | Open |
 
 [GitHub에서 최신 공개 PR 보기](https://github.com/search?type=pullrequests&s=created&o=desc&q=is%3Apublic%20is%3Apr%20author%3AHanJaemin-kr%20-user%3AHanJaemin-kr%20-org%3ATeam-MeU%20-org%3AFocuStudy%20-org%3Auiai-lab%20-org%3AUlsan-Industrial-AI-Lab%20archived%3Afalse)
