@@ -18,7 +18,7 @@ I'm a software engineer based in Ulsan, South Korea. I build fault-diagnosis sof
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-work-dark.png" />
-  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-work-light.png" width="100%" alt="1. 신호처리: 진동 신호에서 결함의 특징을 뽑아내는 코드를 씁니다. FFT, STFT, 포락 스펙트럼, 차수 분석. 2. 진단 모델: 결함을 분류하고 이상을 찾아내는 모델을 만듭니다. PyTorch, 1D-CNN, TabNet, One-Class SVM, 의사결정트리. 3. 서버와 데이터: 센서 데이터를 받아 저장하고 화면에 보여 주는 서버를 만듭니다. NestJS, TypeScript, Vue, InfluxDB, MySQL, Redis. 4. 배포와 운영: 만든 시스템을 현장 서버에 배포하고 계속 운영합니다. Docker Compose, Nginx, GitHub Actions, Linux." />
+  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-work-light.png" width="100%" alt="1. 신호처리: 진동 신호에서 결함의 특징을 뽑아내는 코드를 씁니다. FFT, STFT, 포락 스펙트럼, 차수 분석. 2. 진단 모델: 연구팀과 함께 결함을 분류하고 이상을 찾아내는 모델을 만듭니다. PyTorch, 1D-CNN, TabNet, One-Class SVM, 의사결정트리. 3. 서버와 데이터: 센서 데이터를 받아 저장하고 화면에 보여 주는 서버를 만듭니다. NestJS, TypeScript, Vue, InfluxDB, MySQL, Redis. 4. 배포와 운영: 만든 시스템을 현장 서버에 배포하고 계속 운영합니다. Docker Compose, Nginx, GitHub Actions, Linux." />
 </picture>
 </p>
 
