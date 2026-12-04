@@ -51,6 +51,20 @@ const labels = {
   'grafana/plugin-tools': 'Grafana 플러그인 개발 도구',
   'tradingview/lightweight-charts': '금융 차트 라이브러리',
 };
+// Korean one-line summaries kept by hand, written from each PR's description.
+// A PR missing here is listed with its original title.
+const summaries = {
+  'eclipse-basyx/basyx-aas-web-ui#1590': '엔드포인트가 여러 개인 AAS 디스크립터에서 설정한 저장소와 맞는 엔드포인트를 먼저 쓰도록 수정',
+  'eclipse-basyx/basyx-aas-web-ui#1589': '연결 확인이 실패하면 어느 구성요소인지와 점검할 항목을 알려 주도록 안내 보강',
+  'eclipse-basyx/basyx-aas-web-ui#1588': 'Company Data Portal에서 은행 계좌를 삭제할 수 있게 하고, 삭제 뒤 검증 오류와 저장 상태가 맞도록 수정',
+  'node-influx/node-influx#790': '보존 정책을 만들거나 바꿀 때 샤드 그룹 기간을 지정하는 옵션 추가',
+  'node-influx/node-influx#789': '호스트에 기본 경로가 설정돼 있으면 ping 요청에도 그 경로가 붙도록 수정',
+  'grafana/plugin-tools#3116': 'rspack 개발 빌드에서 Grafana 런타임에 없는 jsxDEV가 나오지 않도록 플러그인 템플릿 수정',
+  'grafana/grafana#139038': '필드 계산 변환에서 계산에 쓰이지 않은 쿼리 결과가 사라지지 않도록 수정',
+  'grafana/grafana#137544': 'Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서도 게이지 자동 범위가 맞게 잡히도록 수정',
+  'influxdata/influxdb-client-python#740': '클라이언트를 import할 때 NumPy가 함께 로드되지 않도록 수정',
+  'tradingview/lightweight-charts#2222': '시간축의 사용자 정의 라벨이 서로 겹쳐 그려지지 않도록 수정',
+};
 const pending = { Open: '진행 중', Draft: '초안' };
 
 // Group by repository. Repositories with more merged PRs come first; ties keep newest-first order.
@@ -74,7 +88,7 @@ for (const group of ordered) {
   oss.push('', '**[' + group.name + '](' + url + ')**' + (labels[group.key] ? ' · ' + labels[group.key] : ''));
   const sorted = [...group.prs].sort((a, b) => (b.state === 'Merged') - (a.state === 'Merged'));
   for (const pr of sorted) {
-    oss.push('- ' + text(pr.title) + ' [#' + pr.number + '](' + url + '/pull/' + pr.number + ')'
+    oss.push('- ' + (summaries[group.key + '#' + pr.number] || text(pr.title)) + ' [#' + pr.number + '](' + url + '/pull/' + pr.number + ')'
       + (pending[pr.state] ? ' · ' + pending[pr.state] : ''));
   }
 }
