@@ -5,7 +5,6 @@ if (!/^[a-z0-9-]+$/i.test(user)) throw new Error('Invalid GH_USER');
 const excluded = ['Team-MeU', 'FocuStudy', 'uiai-lab', 'Ulsan-Industrial-AI-Lab'];
 const query = ['is:public', 'is:pr', 'author:' + user, '-user:' + user,
   ...excluded.map(name => '-org:' + name), 'archived:false'].join(' ');
-const searchLink = 'https://github.com/search?type=pullrequests&s=created&o=desc&q=' + encodeURIComponent(query);
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'profile-readme-updater' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
 
@@ -15,7 +14,7 @@ async function get(endpoint) {
   return res.json();
 }
 
-// Escape Markdown syntax and HTML, including table separators in PR titles.
+// Escape Markdown syntax and HTML in PR titles.
 const text = value => String(value || '').replace(/\s+/g, ' ').trim()
   .replace(/[&<>\\|`*_[\]~!]/g, c => '&#' + c.codePointAt(0) + ';')
   .replace(/@(?=[a-z0-9-])/gi, '&#64;');
@@ -41,13 +40,44 @@ for (let page = 1; page <= 10; page++) {
 }
 const prs = [...prMap.values()];
 const merged = prs.filter(pr => pr.state === 'Merged').length;
-const countRepos = new Set(prs.map(pr => pr.name.toLowerCase())).size;
-const badge = (label, count, color) => '![' + label + '](https://img.shields.io/badge/' + label + '-' + count + '-' + color + '?style=flat-square)';
-const oss = [badge('PRs', prs.length, '22C55E') + ' ' + badge('Merged', merged, '16A34A') + ' ' + badge('Repos', countRepos, '065F46'), '',
-  ...(prs.length ? ['| Project | Pull Request | Status |', '|---|---|---|', ...prs.map(pr => {
-    const url = 'https://github.com/' + pr.name;
-    return '| [' + pr.name + '](' + url + ') | [#' + pr.number + '](' + url + '/pull/' + pr.number + ') ' + text(pr.title) + ' | ' + pr.state + ' |';
-  })] : ['아직 표시할 공개 오픈소스 PR이 없습니다.']), '', '[GitHub에서 최신 공개 PR 보기](' + searchLink + ')'];
+const open = prs.length - merged;
+
+// One-line descriptions kept by hand. A repository missing here is listed without one.
+const labels = {
+  'eclipse-basyx/basyx-aas-web-ui': 'Industry 4.0 자산관리쉘(AAS) 웹 UI',
+  'node-influx/node-influx': 'InfluxDB Node.js 클라이언트',
+  'influxdata/influxdb-client-python': 'InfluxDB Python 클라이언트',
+  'grafana/grafana': '모니터링·시각화 플랫폼',
+  'grafana/plugin-tools': 'Grafana 플러그인 개발 도구',
+  'tradingview/lightweight-charts': '금융 차트 라이브러리',
+};
+const pending = { Open: '진행 중', Draft: '초안' };
+
+// Group by repository. Repositories with more merged PRs come first; ties keep newest-first order.
+const groups = new Map();
+for (const pr of prs) {
+  const key = pr.name.toLowerCase();
+  if (!groups.has(key)) groups.set(key, { key, name: pr.name, prs: [] });
+  groups.get(key).prs.push(pr);
+}
+const mergedIn = group => group.prs.filter(pr => pr.state === 'Merged').length;
+const ordered = [...groups.values()].sort((a, b) => mergedIn(b) - mergedIn(a) || b.prs.length - a.prs.length);
+
+const sent = '프로젝트 ' + ordered.length + '곳에 보낸 공개 PR ' + prs.length + '건';
+const lead = !prs.length ? '아직 표시할 공개 오픈소스 PR이 없습니다.'
+  : !open ? sent + '이 모두 병합됐습니다.'
+    : !merged ? sent + '이 모두 진행 중입니다.'
+      : sent + ' 가운데 ' + merged + '건이 병합됐고 ' + open + '건은 진행 중입니다.';
+const oss = [lead];
+for (const group of ordered) {
+  const url = 'https://github.com/' + group.name;
+  oss.push('', '**[' + group.name + '](' + url + ')**' + (labels[group.key] ? ' · ' + labels[group.key] : ''));
+  const sorted = [...group.prs].sort((a, b) => (b.state === 'Merged') - (a.state === 'Merged'));
+  for (const pr of sorted) {
+    oss.push('- ' + text(pr.title) + ' [#' + pr.number + '](' + url + '/pull/' + pr.number + ')'
+      + (pending[pr.state] ? ' · ' + pending[pr.state] : ''));
+  }
+}
 
 function replaceBlock(md, label, lines) {
   const start = '<!-- ' + label + ':START -->';
