@@ -6,23 +6,31 @@ I'm a software engineer based in Ulsan, South Korea. I build predictive-maintena
 
 #### 회사에서 만든 것
 
-- **제조 설비 예지보전 모니터링 플랫폼** · `NestJS` `Vue` `InfluxDB` `MySQL` `Redis` `Docker Compose`<br>
-  진동, AE, 온도, 가스, PLC 데이터를 받아 운영 화면과 알람, AI 진단으로 잇는 플랫폼입니다. 센서 데이터 수집 서버와 Redis, InfluxDB, MySQL 3계층 저장 구조, 대시보드를 만들었습니다. 서비스들을 Docker Compose로 표준화해, 같은 뼈대를 현장마다 맞춰 구축하고 운영합니다.
-- **공작기계 공구 진단 시스템** · `Python` `PyTorch` `Vue`<br>
-  작업자의 소리와 경험으로 공구 상태를 판단하던 공작기계 현장에 진동 기반 공구 진단 시스템을 만들었습니다. PLC 기록으로 공구 사용 구간을 나누고 테스트베드 실험으로 결함 데이터를 쌓아, 연구팀과 진단 모델을 만들었습니다. 라벨링 도구와 스펙트럼 진단 화면을 개발하고, AI 결과를 알람에 연결했습니다.
-- **지하배관 관제 시스템** · `NestJS` `Vue` `InfluxDB` `MySQL`<br>
+- **[제조 설비 예지보전 모니터링 플랫폼](https://jaemin-portfolio.vercel.app/projects/industrial-equipment-monitoring-platform)** · `NestJS` `Vue` `InfluxDB` `MySQL` `Redis` `Docker Compose`<br>
+  진동, AE, 온도, 가스, PLC 데이터를 받아 운영 화면과 알람, AI 진단으로 잇는 플랫폼입니다. 센서 데이터 수집 서버와 대시보드를 만들었고, 저장 구조를 Redis, InfluxDB, MySQL 3계층으로 다시 설계해 약 한 달 이중 기록을 거쳐 운영 중에 교체했습니다. 서비스들을 Docker Compose로 표준화해, 같은 뼈대를 현장마다 맞춰 구축하고 운영합니다.<br>
+  집계 쿼리 약 80배(전환 테스트 기준), 배포 업무 약 2일 → 30분
+- **[공작기계 공구 진단 시스템](https://jaemin-portfolio.vercel.app/projects/machine-tool-ai-diagnostics)** · `Python` `PyTorch` `Vue`<br>
+  작업자의 소리와 경험으로 공구 상태를 판단하던 공작기계 현장에 진동 기반 공구 진단 시스템을 만들었습니다. PLC 기록으로 공구 사용 구간을 나누고 테스트베드 실험으로 결함 데이터를 쌓아, 연구팀과 진단 모델을 만들었습니다. 라벨링 도구와 스펙트럼 진단 화면을 개발하고, AI 결과를 알람에 연결했습니다.<br>
+  현장 운용 중 실제 결함 9건 감지, 이상탐지 98%(협력기업 결함 데이터셋, 연구팀 공동 모델)
+- **[지하배관 관제 시스템](https://jaemin-portfolio.vercel.app/projects/smart-pipeline-control-system)** · `NestJS` `Vue` `InfluxDB` `MySQL`<br>
   지하배관의 진동, AE 센서 데이터를 P-LTE로 실시간 수집해 모니터링과 규칙 기반 진단을 돌리는 관제 시스템입니다. 배관·맨홀·포인트 계층과 센서 위치 데이터, 특징값 API, 관제센터 연동, 관제 화면을 맡았습니다.
 
 #### 개인 프로젝트
 
-- **PredicTrade** · `Python` `FastAPI` `React` `Redis` `SQLite` `Ollama`<br>
-  암호화폐 선물 자동매매 시스템입니다. 실시간 선물 데이터를 수집해 전략 신호, 리스크 검사, 주문, 거래 회고까지 연결했습니다. 새 전략은 실거래에 넣기 전에 Shadow로 기록만 하며 검증하고, 로컬 LLM은 조언과 회고에만 씁니다.
+- **[PredicTrade](https://jaemin-portfolio.vercel.app/projects/ai-algorithmic-trading-platform)** · `Python` `FastAPI` `React` `Redis` `InfluxDB` `SQLite` `Ollama` `Docker Compose`<br>
+  암호화폐 무기한 선물 자동매매 시스템입니다. 시세, 온체인, 뉴스 수집부터 전략 신호, 리스크 검사, 주문, 거래 회고까지 서비스로 나눠 Docker Compose로 돌립니다. 룰 기반 전략 여러 개를 앙상블로 쓰고, 새 전략은 Shadow로 기록만 하며 검증한 뒤에 실거래에 올립니다. 로컬 LLM은 매매를 결정하지 않고 조언과 회고에만 씁니다. 2026년 6월부터 실계좌로 운영하고 있습니다.
 - **In-season** · `Nuxt 3` `NestJS` `Prisma` `PostgreSQL` `Redis`<br>
-  계절 관광지나 팝업처럼 지금 아니면 늦는 장소를, 남은 기간과 제철 점수로 지도에 보여 주는 웹앱입니다. 공유 링크로 장소를 저장하고 웹 푸시로 알려 줍니다.
-- **worklog** · `FastAPI` `SQLite` `React` `MCP`<br>
-  Claude Code와 대화하다 나온 할 일과 마감을 바로 기록하는 개인 업무 대시보드입니다. 메일과 캘린더에서 놓친 일을 찾아 주고, 마감 알림을 메일로 보냅니다.
-- **PredicStock** · `React` `FastAPI` `SQLite` `Ollama`<br>
-  미국과 국내 주식의 시세, 기업 정보, 보유종목, 차트 기반 LLM 상담을 한곳에 모은 리서치 도구입니다.
+  계절 관광지나 팝업처럼 지금 아니면 늦는 장소를 지도에 보여 주는 웹앱(PWA)입니다. 장소마다 남은 기간을 두고, 날씨와 계절 적합도, 트렌드, 마감 임박도를 합친 제철 점수로 순서를 매깁니다. 공유 링크로 장소를 저장하고 웹 푸시로 알려 줍니다.
+- **CareFeed** · `Next.js` `Spring Boot` `PostgreSQL`<br>
+  질환별로 환자에게 필요한 뉴스와 커뮤니티를 모은 서비스입니다. RSS, PubMed, YouTube에서 글을 수집해 LLM으로 가공해 보여 주고, 웹 푸시로 알림을 보냅니다. 화면은 Next.js가, API와 수집, DB는 Spring Boot가 맡습니다.
+- **[worklog](https://jaemin-portfolio.vercel.app/projects/worklog-dashboard)** · `FastAPI` `SQLite` `React` `MCP`<br>
+  Claude Code와 대화하다 나온 할 일과 마감을 바로 기록하는 개인 업무 대시보드입니다. MCP 서버와 한국어 날짜 해석기를 만들어 "금요일까지"처럼 말한 그대로 기록합니다. 메일과 캘린더에서 놓친 일을 찾아 주고, 마감 알림을 메일로 보냅니다.
+- **[PredicStock](https://jaemin-portfolio.vercel.app/projects/predicstock)** · `React` `FastAPI` `SQLite` `Ollama`<br>
+  미국과 국내 주식의 시세, 기업 정보, 보유종목, 차트 기반 LLM 상담을 한곳에 모은 리서치 도구입니다. LLM이 답할 때 근거로 삼은 차트를 그 시점 그대로 남겨 둡니다.
+- **cert-tube** · `Python` `Ollama` `FFmpeg`<br>
+  자격증 핵심 요약과 기출 풀이 영상을 자동으로 만드는 파이프라인입니다. 참고 자료를 모아 로컬 LLM이 대본을 쓰면 사람이 검수하고, 나레이션과 자막, 슬라이드를 합성해 영상으로 만듭니다.
+- **Time Travel Trader** · `Nuxt 3` `NestJS` `Socket.IO`<br>
+  과거 시세를 한 봉씩 재생하며 진입과 청산, 리스크 판단을 연습하는 트레이딩 시뮬레이터입니다.
 
 #### 오픈소스 기여
 
