@@ -1,30 +1,18 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-banner-dark.png" />
-  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-banner-light.png" width="100%" alt="한재민. 산업 AI 소프트웨어 엔지니어. 설비 신호를 받아 신호처리, 진단 모델, 서버·DB, 화면으로 이어지는 구간을 개발합니다. Jaemin Han, Ulsan, South Korea." />
-</picture>
-</p>
+### 안녕하세요, 한재민입니다.
 
-산업 설비의 상태를 진단하는 소프트웨어를 만듭니다. 진동 신호를 처리하는 코드와 진단 모델부터, 센서 데이터를 받아 저장하고 화면에 보여 주는 서버까지 개발해 현장 서버에 배포하고 운영합니다.
+㈜예측진단기술에서 산업 설비 상태진단·예지보전 시스템을 만드는 소프트웨어 엔지니어입니다. 진동 센서 데이터를 받아 저장하는 서버, 결함을 찾아내는 진단 모델, 설비 상태를 보여 주는 대시보드를 개발하고 현장 서버에 배포해 운영합니다.
 
-2025년 3월부터 ㈜예측진단기술 SW개발팀에서 선임연구원으로 일하고 있습니다. 그 전에는 울산대학교 대학원 산업 인공지능 연구실에서 진동 신호처리와 딥러닝 기반 결함 진단을 연구했습니다.
+I'm a software engineer based in Ulsan, South Korea. I build predictive-maintenance software for industrial equipment: sensor data ingestion, time-series storage, diagnosis models and dashboards.
 
-회사에서 만든 시스템은 소스와 세부 내용을 공개하지 않습니다. 공개할 수 있는 범위는 [포트폴리오](https://jaemin-portfolio.vercel.app/)에 정리해 두었습니다. 연락은 [hanjaemin.mail@gmail.com](mailto:hanjaemin.mail@gmail.com)이나 [LinkedIn](https://www.linkedin.com/in/jaemin-han-23093b305/)으로 주시면 됩니다. 블로그는 [hello-jaemin.tistory.com](https://hello-jaemin.tistory.com)입니다.
+#### 하는 일
 
-I'm a software engineer based in Ulsan, South Korea. I build fault-diagnosis software for industrial equipment: signal processing, diagnosis models, and the backend that collects, stores and serves sensor data.
+- 센서 데이터 수집 서버와 시계열 저장 구조를 만듭니다. (NestJS, Socket.IO, InfluxDB, MySQL, Redis)
+- 진동 신호처리와 결함 진단 모델을 연구팀과 함께 개발해 서비스에 올립니다. (Python, PyTorch)
+- 설비 상태와 알람을 보여 주는 모니터링 대시보드를 만듭니다. (Vue, TypeScript)
+- 여러 현장 서버의 배포와 운영을 맡고 있습니다. (Docker Compose, Nginx, GitHub Actions)
+- 일하면서 쓰는 Grafana, InfluxDB 클라이언트 같은 도구에 버그 수정과 기능을 기여합니다.
 
-### 만드는 것
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-work-dark.png" />
-  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-work-light.png" width="100%" alt="1. 신호처리: 진동 신호에서 결함의 특징을 뽑아내는 코드를 씁니다. FFT, STFT, 포락 스펙트럼, 차수 분석. 2. 진단 모델: 연구팀과 함께 결함을 분류하고 이상을 찾아내는 모델을 만듭니다. PyTorch, 1D-CNN, TabNet, One-Class SVM, 의사결정트리. 3. 서버와 데이터: 센서 데이터를 받아 저장하고 화면에 보여 주는 서버를 만듭니다. NestJS, TypeScript, Vue, InfluxDB, MySQL, Redis. 4. 배포와 운영: 만든 시스템을 현장 서버에 배포하고 계속 운영합니다. Docker Compose, Nginx, GitHub Actions, Linux." />
-</picture>
-</p>
-
-### 오픈소스 기여
-
-일하면서 쓰는 도구에서 버그나 빠진 기능을 발견하면 직접 고쳐 원 저장소에 보냅니다.
+#### 오픈소스 기여
 
 <!-- 아래 구간은 scripts/update-oss.mjs 가 공개 PR을 읽어 자동으로 다시 씁니다. 손으로 고치지 않습니다. -->
 <!-- OSS:START -->
@@ -53,11 +41,13 @@ I'm a software engineer based in Ulsan, South Korea. I build fault-diagnosis sof
 - 시간축의 사용자 정의 라벨이 서로 겹쳐 그려지던 문제 수정 [#2222](https://github.com/tradingview/lightweight-charts/pull/2222) · 진행 중
 <!-- OSS:END -->
 
-### 학력과 논문
+#### 경력과 학력
 
-울산대학교 IT융합학부를 졸업하고(2017.03–2023.02), 같은 대학 대학원 전기전자컴퓨터공학과에서 석사 학위를 받았습니다(2023.03–2025.02).
+- 2025.03 ~ 현재 · ㈜예측진단기술 SW개발팀 선임연구원
+- 2023.03 ~ 2025.02 · 울산대학교 대학원 산업 인공지능 연구실 석사 연구원 (전기전자컴퓨터공학 석사)
+- 2017.03 ~ 2023.02 · 울산대학교 IT융합학부 학사
 
-석사 학위논문은 「공작기계 설비 건전성 진단을 위한 신호처리 알고리즘 개발 및 딥러닝 기반의 상태 분류 알고리즘에 관한 연구」(2025.02, 지도교수 김종면)입니다. 학술대회에서는 제1저자로 두 편을 발표했습니다.
+석사 학위논문은 「공작기계 설비 건전성 진단을 위한 신호처리 알고리즘 개발 및 딥러닝 기반의 상태 분류 알고리즘에 관한 연구」(2025.02)이고, 학술대회에서 제1저자로 두 편을 발표했습니다.
 
 - 진동 스펙트럼·CNN 기반 회전수 적응형 베어링 결함 검출, 드라이브·앤·컨트롤 2024 춘계학술대회 (2024.05)
 - AutoML 기반 영상 집중도 측정 모델 효용성 분석, 한국인공지능융합기술학회 2023 하계학술대회 (2023.08)
@@ -84,3 +74,10 @@ I'm a software engineer based in Ulsan, South Korea. I build fault-diagnosis sof
 - ISO 18436-2 기계설비 상태감시·진단 기술자 영역 I·II 교육 이수 (70시간)
 
 </details>
+
+#### 링크
+
+- 포트폴리오: [jaemin-portfolio.vercel.app](https://jaemin-portfolio.vercel.app/)
+- 블로그: [hello-jaemin.tistory.com](https://hello-jaemin.tistory.com)
+- LinkedIn: [in/jaemin-han-23093b305](https://www.linkedin.com/in/jaemin-han-23093b305/)
+- 메일: [hanjaemin.mail@gmail.com](mailto:hanjaemin.mail@gmail.com)
