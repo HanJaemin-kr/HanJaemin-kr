@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 프로필 README 머리 배너 원본. 880x250 화면을 2배율로 찍어 assets/profile-banner-{light,dark}.png 로 저장한다. 주소 끝에 ?dark 를 붙이면 어두운 판. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&family=JetBrains+Mono:wght@400;500&display=block">
+<style>
+:root { --bg:#f6f4ee; --grid:rgba(42,43,38,.055); --border:#dcd9cf; --text:#2a2b26; --strong:#191a16; --muted:#5b5d55; --accent:#b23a26; }
+html[data-theme=dark] { --bg:#171815; --grid:rgba(227,225,216,.05); --border:#383a33; --text:#e3e1d8; --strong:#f4f2ea; --muted:#aaa89d; --accent:#ec8a72; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:880px; height:250px; overflow:hidden; }
+body { background:var(--bg); color:var(--text); font-family:'Pretendard Variable', Pretendard, sans-serif;
+  background-image:linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size:22px 22px; background-position:-1px -1px; border:1px solid var(--border); position:relative; }
+.left { position:absolute; left:46px; top:34px; width:470px; }
+.role { font-family:'Nanum Pen Script', cursive; color:var(--accent); font-size:31px; line-height:1; letter-spacing:.2px; transform:rotate(-1.2deg); transform-origin:left center; }
+.name { font-family:'Gowun Batang', serif; font-weight:700; color:var(--strong); font-size:82px; line-height:1.08; letter-spacing:-1px; margin-top:8px; }
+.rule { height:2px; background:var(--strong); margin-top:12px; }
+.meta { margin-top:13px; font-family:'JetBrains Mono', monospace; font-size:12.5px; letter-spacing:2.2px; color:var(--muted); }
+svg { position:absolute; right:38px; top:30px; }
+.axis { stroke:var(--strong); stroke-width:1.5; fill:none; }
+.spec { stroke:var(--text); stroke-width:1.5; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+.tick { font-family:'JetBrains Mono', monospace; font-size:10.5px; fill:var(--muted); }
+.pen { stroke:var(--accent); stroke-width:2.3; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.note { font-family:'Nanum Pen Script', cursive; font-size:25px; fill:var(--accent); }
+</style>
+</head>
+<body>
+<div class="left">
+  <div class="role">산업 AI 엔지니어 (설비 진단·현장 구축·운영)</div>
+  <div class="name">한재민</div>
+  <div class="rule"></div>
+  <div class="meta">JAEMIN HAN · ULSAN, SOUTH KOREA</div>
+</div>
+<svg width="310" height="192" viewBox="0 0 310 192" aria-hidden="true">
+  <path class="axis" d="M22 14 V150 H300"/>
+  <path id="spec" class="spec" d=""/>
+  <text class="tick" x="62" y="166" text-anchor="middle">1X</text>
+  <text class="tick" x="114" y="166" text-anchor="middle">2X</text>
+  <text class="tick" x="166" y="166" text-anchor="middle">3X</text>
+  <text class="tick" x="300" y="166" text-anchor="end">Hz</text>
+  <!-- 빨간 펜: 회전 성분이 아닌 봉우리에 동그라미 -->
+  <path class="pen" d="M205 92 C203 64 222 50 240 53 C260 56 268 82 262 104 C256 124 232 132 216 122 C204 114 201 98 208 82 C213 70 224 60 238 58"/>
+  <path class="pen" d="M216 22 C230 24 240 32 245 46"/>
+  <path class="pen" d="M236 41 L245 47 L249 37"/>
+  <text class="note" x="58" y="30" transform="rotate(-3 58 30)">알람보다 신호 먼저</text>
+</svg>
+<script>
+if (location.search.includes('dark')) document.documentElement.dataset.theme = 'dark';
+// 정해진 씨앗으로 스펙트럼 선을 그린다(찍을 때마다 같은 모양).
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const peaks = [[62, 96], [114, 58], [166, 34], [236, 74], [88, 12], [140, 10], [276, 14]];
+const pts = [];
+for (let x = 24; x <= 298; x += 2) {
+  let y = 3 + rnd() * 5;
+  for (const [px, h] of peaks) { const d = Math.abs(x - px); if (d < 7) y = Math.max(y, h * Math.pow(1 - d / 7, 2.2) + rnd() * 2); }
+  pts.push((x === 24 ? 'M' : 'L') + x + ' ' + (148 - y).toFixed(1));
+}
+document.getElementById('spec').setAttribute('d', pts.join(' '));
+</script>
+</body>
+</html>

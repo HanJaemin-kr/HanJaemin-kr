@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 프로필 README "일하는 방식" 네 칸 원본. 880x206 화면을 2배율로 찍어 assets/profile-approach-{light,dark}.png 로 저장한다. 주소 끝에 ?dark 를 붙이면 어두운 판. 문구는 포트폴리오 사이트 data/home.json 의 approach.layers 와 같게 둔다. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=block">
+<style>
+:root { --bg:#fbfaf5; --border:#dcd9cf; --text:#2a2b26; --strong:#191a16; --muted:#5b5d55; --accent:#b23a26; }
+html[data-theme=dark] { --bg:#1e1f1b; --border:#383a33; --text:#e3e1d8; --strong:#f4f2ea; --muted:#aaa89d; --accent:#ec8a72; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:880px; height:206px; overflow:hidden; }
+body { background:var(--bg); color:var(--text); font-family:'Pretendard Variable', Pretendard, sans-serif; word-break:keep-all; }
+.row { display:grid; grid-template-columns:repeat(4, 1fr); height:206px; border-top:2px solid var(--strong); border-bottom:2px solid var(--strong); }
+.cell { padding:16px 20px 0 20px; border-left:1px solid var(--border); }
+.cell:first-child { border-left:0; padding-left:4px; }
+.num { font-family:'Nanum Pen Script', cursive; color:var(--accent); font-size:40px; line-height:1; }
+.title { font-family:'Gowun Batang', serif; font-weight:700; color:var(--strong); font-size:19.5px; line-height:1.35; margin-top:8px; letter-spacing:-.3px; min-height:53px; }
+.lead { font-size:14.5px; line-height:1.6; color:var(--muted); margin-top:6px; }
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="cell"><div class="num">1</div><div class="title">신호를 읽는다</div><div class="lead">알람보다 신호를 먼저 봅니다. 결함은 트렌드와 스펙트럼에서 직접 판단합니다.</div></div>
+  <div class="cell"><div class="num">2</div><div class="title">현장에 맞게 세운다</div><div class="lead">현장마다 망, 보안, 알람 기준이 다릅니다. 구축 방식은 고객과 함께 정합니다.</div></div>
+  <div class="cell"><div class="num">3</div><div class="title">데이터를 만들고 모델을 올린다</div><div class="lead">고장은 드물어 결함 데이터는 늘 부족합니다. 확보할 경로부터 찾습니다.</div></div>
+  <div class="cell"><div class="num">4</div><div class="title">계속 맞게 돌린다</div><div class="lead">설치만 되고 쓰이지 않는 시스템을 만들지 않으려고 운영 기준을 세웁니다.</div></div>
+</div>
+<script>if (location.search.includes('dark')) document.documentElement.dataset.theme = 'dark';</script>
+</body>
+</html>

@@ -1,14 +1,26 @@
-산업 AI 엔지니어 한재민입니다. 설비 신호로 결함을 판단하고, 현장 조건에 맞는 AI 진단 시스템을 세워 여러 현장에서 운영합니다.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-banner-dark.png" />
+  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-banner-light.png" width="100%" alt="한재민. 산업 AI 엔지니어 (설비 진단·현장 구축·운영). Jaemin Han, Ulsan, South Korea." />
+</picture>
+</p>
 
-알람보다 신호를 먼저 보고, 결함은 트렌드와 스펙트럼에서 직접 판단합니다. 현장마다 망과 보안, 알람 기준이 달라서 구축 방식은 고객과 함께 정합니다. 고장이 드물어 결함 데이터는 늘 부족하기 때문에 데이터를 확보할 경로부터 찾습니다. 설치만 해 두고 쓰이지 않는 시스템이 되지 않도록 운영 기준도 세웁니다.
-
-2025년 3월부터 ㈜예측진단기술 SW개발팀에서 선임연구원으로 일하고 있습니다. 그 전에는 울산대학교 대학원 산업 인공지능 연구실에서 진동 신호처리와 딥러닝 기반 설비 결함 진단을 연구했습니다.
+설비 신호로 결함을 판단하고, 현장 조건에 맞는 AI 진단 시스템을 세워 여러 현장에서 운영합니다. 2025년 3월부터 ㈜예측진단기술 SW개발팀에서 선임연구원으로 일하고 있고, 그 전에는 울산대학교 대학원 산업 인공지능 연구실에서 진동 신호처리와 딥러닝 기반 설비 결함 진단을 연구했습니다.
 
 회사와 현장에서 만든 시스템은 소스와 세부 내용을 공개하지 않습니다. 공개할 수 있는 범위로 정리한 내용은 [포트폴리오](https://jaemin-portfolio.vercel.app/)에 있습니다.
 
 연락은 [hanjaemin.mail@gmail.com](mailto:hanjaemin.mail@gmail.com)이나 [LinkedIn](https://www.linkedin.com/in/jaemin-han-23093b305/)으로 주시면 됩니다. 글은 [블로그](https://hello-jaemin.tistory.com)에 남깁니다.
 
 I'm an industrial AI engineer based in Ulsan, South Korea. I read machine signals such as vibration and acoustic emission to judge faults, then build and operate diagnosis systems that fit each site.
+
+### 일하는 방식
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-approach-dark.png" />
+  <img src="https://cdn.jsdelivr.net/gh/HanJaemin-kr/HanJaemin-kr@main/assets/profile-approach-light.png" width="100%" alt="1. 신호를 읽는다: 알람보다 신호를 먼저 봅니다. 결함은 트렌드와 스펙트럼에서 직접 판단합니다. 2. 현장에 맞게 세운다: 현장마다 망, 보안, 알람 기준이 다릅니다. 구축 방식은 고객과 함께 정합니다. 3. 데이터를 만들고 모델을 올린다: 고장은 드물어 결함 데이터는 늘 부족합니다. 확보할 경로부터 찾습니다. 4. 계속 맞게 돌린다: 설치만 되고 쓰이지 않는 시스템을 만들지 않으려고 운영 기준을 세웁니다." />
+</picture>
+</p>
 
 ### 오픈소스 기여
 
