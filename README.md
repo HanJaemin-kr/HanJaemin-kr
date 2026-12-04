@@ -4,13 +4,25 @@
 
 I'm a software engineer based in Ulsan, South Korea. I build predictive-maintenance software for industrial equipment: sensor data ingestion, time-series storage, diagnosis models and dashboards.
 
-#### 하는 일
+#### 회사에서 만든 것
 
-- 센서 데이터 수집 서버와 시계열 저장 구조를 만듭니다. (NestJS, Socket.IO, InfluxDB, MySQL, Redis)
-- 진동 신호처리와 결함 진단 모델을 연구팀과 함께 개발해 서비스에 올립니다. (Python, PyTorch)
-- 설비 상태와 알람을 보여 주는 모니터링 대시보드를 만듭니다. (Vue, TypeScript)
-- 여러 현장 서버의 배포와 운영을 맡고 있습니다. (Docker Compose, Nginx, GitHub Actions)
-- 일하면서 쓰는 Grafana, InfluxDB 클라이언트 같은 도구에 버그 수정과 기능을 기여합니다.
+- **제조 설비 예지보전 모니터링 플랫폼** · `NestJS` `Vue` `InfluxDB` `MySQL` `Redis` `Docker Compose`<br>
+  진동, AE, 온도, 가스, PLC 데이터를 받아 운영 화면과 알람, AI 진단으로 잇는 플랫폼입니다. 센서 데이터 수집 서버와 Redis, InfluxDB, MySQL 3계층 저장 구조, 대시보드를 만들었습니다. 서비스들을 Docker Compose로 표준화해, 같은 뼈대를 현장마다 맞춰 구축하고 운영합니다.
+- **공작기계 공구 진단 시스템** · `Python` `PyTorch` `Vue`<br>
+  작업자의 소리와 경험으로 공구 상태를 판단하던 공작기계 현장에 진동 기반 공구 진단 시스템을 만들었습니다. PLC 기록으로 공구 사용 구간을 나누고 테스트베드 실험으로 결함 데이터를 쌓아, 연구팀과 진단 모델을 만들었습니다. 라벨링 도구와 스펙트럼 진단 화면을 개발하고, AI 결과를 알람에 연결했습니다.
+- **지하배관 관제 시스템** · `NestJS` `Vue` `InfluxDB` `MySQL`<br>
+  지하배관의 진동, AE 센서 데이터를 P-LTE로 실시간 수집해 모니터링과 규칙 기반 진단을 돌리는 관제 시스템입니다. 배관·맨홀·포인트 계층과 센서 위치 데이터, 특징값 API, 관제센터 연동, 관제 화면을 맡았습니다.
+
+#### 개인 프로젝트
+
+- **PredicTrade** · `Python` `FastAPI` `React` `Redis` `SQLite` `Ollama`<br>
+  암호화폐 선물 자동매매 시스템입니다. 실시간 선물 데이터를 수집해 전략 신호, 리스크 검사, 주문, 거래 회고까지 연결했습니다. 새 전략은 실거래에 넣기 전에 Shadow로 기록만 하며 검증하고, 로컬 LLM은 조언과 회고에만 씁니다.
+- **In-season** · `Nuxt 3` `NestJS` `Prisma` `PostgreSQL` `Redis`<br>
+  계절 관광지나 팝업처럼 지금 아니면 늦는 장소를, 남은 기간과 제철 점수로 지도에 보여 주는 웹앱입니다. 공유 링크로 장소를 저장하고 웹 푸시로 알려 줍니다.
+- **worklog** · `FastAPI` `SQLite` `React` `MCP`<br>
+  Claude Code와 대화하다 나온 할 일과 마감을 바로 기록하는 개인 업무 대시보드입니다. 메일과 캘린더에서 놓친 일을 찾아 주고, 마감 알림을 메일로 보냅니다.
+- **PredicStock** · `React` `FastAPI` `SQLite` `Ollama`<br>
+  미국과 국내 주식의 시세, 기업 정보, 보유종목, 차트 기반 LLM 상담을 한곳에 모은 리서치 도구입니다.
 
 #### 오픈소스 기여
 
