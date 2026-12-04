@@ -54,16 +54,16 @@ const labels = {
 // Korean one-line summaries kept by hand, written from each PR's description.
 // A PR missing here is listed with its original title.
 const summaries = {
-  'eclipse-basyx/basyx-aas-web-ui#1590': '엔드포인트가 여러 개인 AAS 디스크립터에서 설정한 저장소와 맞는 엔드포인트를 먼저 쓰도록 수정',
-  'eclipse-basyx/basyx-aas-web-ui#1589': '연결 확인이 실패하면 어느 구성요소인지와 점검할 항목을 알려 주도록 안내 보강',
-  'eclipse-basyx/basyx-aas-web-ui#1588': 'Company Data Portal에서 은행 계좌를 삭제할 수 있게 하고, 삭제 뒤 검증 오류와 저장 상태가 맞도록 수정',
-  'node-influx/node-influx#790': '보존 정책을 만들거나 바꿀 때 샤드 그룹 기간을 지정하는 옵션 추가',
-  'node-influx/node-influx#789': '호스트에 기본 경로가 설정돼 있으면 ping 요청에도 그 경로가 붙도록 수정',
-  'grafana/plugin-tools#3116': 'rspack 개발 빌드에서 Grafana 런타임에 없는 jsxDEV가 나오지 않도록 플러그인 템플릿 수정',
-  'grafana/grafana#139038': '필드 계산 변환에서 계산에 쓰이지 않은 쿼리 결과가 사라지지 않도록 수정',
-  'grafana/grafana#137544': 'Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서도 게이지 자동 범위가 맞게 잡히도록 수정',
-  'influxdata/influxdb-client-python#740': '클라이언트를 import할 때 NumPy가 함께 로드되지 않도록 수정',
-  'tradingview/lightweight-charts#2222': '시간축의 사용자 정의 라벨이 서로 겹쳐 그려지지 않도록 수정',
+  'eclipse-basyx/basyx-aas-web-ui#1590': '엔드포인트가 여러 개인 AAS 디스크립터에서, 설정한 저장소와 맞는 엔드포인트를 먼저 쓰도록 수정',
+  'eclipse-basyx/basyx-aas-web-ui#1589': '연결에 실패하면 어느 구성요소가 문제인지, 무엇을 점검해야 하는지 알려 주도록 안내 개선',
+  'eclipse-basyx/basyx-aas-web-ui#1588': 'Company Data Portal에 은행 계좌 삭제 기능을 넣고, 삭제한 뒤 검증 오류와 저장 상태가 어긋나지 않도록 수정',
+  'node-influx/node-influx#790': '보존 정책에 샤드 그룹 기간을 지정하는 옵션 추가',
+  'node-influx/node-influx#789': '기본 경로가 설정된 호스트에서 ping 요청이 그 경로를 빠뜨리던 문제 수정',
+  'grafana/plugin-tools#3116': 'rspack 개발 빌드가 Grafana 런타임에 없는 jsxDEV를 내보내던 문제를 플러그인 템플릿에서 수정',
+  'grafana/grafana#139038': '필드 계산 변환에서, 계산에 쓰이지 않은 쿼리의 결과가 사라지던 문제 수정',
+  'grafana/grafana#137544': 'Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서 게이지 자동 범위가 어긋나던 문제 수정',
+  'influxdata/influxdb-client-python#740': '클라이언트를 import하기만 해도 NumPy가 함께 로드되던 문제 수정',
+  'tradingview/lightweight-charts#2222': '시간축의 사용자 정의 라벨이 서로 겹쳐 그려지던 문제 수정',
 };
 const pending = { Open: '진행 중', Draft: '초안' };
 
@@ -77,11 +77,11 @@ for (const pr of prs) {
 const mergedIn = group => group.prs.filter(pr => pr.state === 'Merged').length;
 const ordered = [...groups.values()].sort((a, b) => mergedIn(b) - mergedIn(a) || b.prs.length - a.prs.length);
 
-const sent = '프로젝트 ' + ordered.length + '곳에 보낸 공개 PR ' + prs.length + '건';
+const sent = '지금까지 ' + ordered.length + '개 프로젝트에 공개 PR ' + prs.length + '건을 보냈';
 const lead = !prs.length ? '아직 표시할 공개 오픈소스 PR이 없습니다.'
-  : !open ? sent + '이 모두 병합됐습니다.'
-    : !merged ? sent + '이 모두 진행 중입니다.'
-      : sent + ' 가운데 ' + merged + '건이 병합됐고 ' + open + '건은 진행 중입니다.';
+  : !open ? sent + '고, 모두 병합됐습니다.'
+    : !merged ? sent + '습니다. 모두 진행 중입니다.'
+      : sent + '습니다. ' + merged + '건이 병합됐고 ' + open + '건은 진행 중입니다.';
 const oss = [lead];
 for (const group of ordered) {
   const url = 'https://github.com/' + group.name;

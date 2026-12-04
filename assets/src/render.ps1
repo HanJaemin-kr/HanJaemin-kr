@@ -9,8 +9,8 @@ $base = "file:///" + ($src -replace '\\', '/')
 $jobs = @(
   @("banner.html", "profile-banner-light.png", "880,250"),
   @("banner.html?dark", "profile-banner-dark.png", "880,250"),
-  @("approach.html", "profile-approach-light.png", "880,206"),
-  @("approach.html?dark", "profile-approach-dark.png", "880,206")
+  @("work.html", "profile-work-light.png", "880,236"),
+  @("work.html?dark", "profile-work-dark.png", "880,236")
 )
 foreach ($j in $jobs) {
   $png = Join-Path $out $j[1]

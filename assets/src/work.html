@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 프로필 README "만드는 것" 네 칸 원본. 880x236 화면을 2배율로 찍어 assets/profile-work-{light,dark}.png 로 저장한다. 주소 끝에 ?dark 를 붙이면 어두운 판. 문구를 고치면 README 의 대체 텍스트(alt)도 같이 고친다. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=block">
+<style>
+:root { --bg:#fbfaf5; --border:#dcd9cf; --text:#2a2b26; --strong:#191a16; --muted:#5b5d55; --accent:#b23a26; }
+html[data-theme=dark] { --bg:#1e1f1b; --border:#383a33; --text:#e3e1d8; --strong:#f4f2ea; --muted:#aaa89d; --accent:#ec8a72; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:880px; height:236px; overflow:hidden; }
+body { background:var(--bg); color:var(--text); font-family:'Pretendard Variable', Pretendard, sans-serif; word-break:keep-all; }
+.row { display:grid; grid-template-columns:repeat(4, 1fr); height:236px; border-top:2px solid var(--strong); border-bottom:2px solid var(--strong); }
+.cell { padding:14px 18px 0 20px; border-left:1px solid var(--border); }
+.cell:first-child { border-left:0; padding-left:6px; }
+.num { font-family:'Nanum Pen Script', cursive; color:var(--accent); font-size:38px; line-height:1; }
+.title { font-family:'Gowun Batang', serif; font-weight:700; color:var(--strong); font-size:21px; line-height:1.3; margin-top:6px; letter-spacing:-.3px; }
+.lead { font-size:14.5px; line-height:1.55; color:var(--text); margin-top:8px; min-height:68px; }
+.stack { font-size:12.5px; line-height:1.7; color:var(--muted); margin-top:8px; padding-top:9px; border-top:1px dashed var(--border); letter-spacing:.1px; white-space:nowrap; }
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="cell"><div class="num">1</div><div class="title">신호처리</div><div class="lead">진동 신호에서 결함의 특징을 뽑아내는 코드를 씁니다.</div><div class="stack">FFT · STFT<br>포락 스펙트럼 · 차수 분석</div></div>
+  <div class="cell"><div class="num">2</div><div class="title">진단 모델</div><div class="lead">결함을 분류하고 이상을 찾아내는 모델을 만듭니다.</div><div class="stack">PyTorch · 1D-CNN · TabNet<br>One-Class SVM · 의사결정트리</div></div>
+  <div class="cell"><div class="num">3</div><div class="title">서버와 데이터</div><div class="lead">센서 데이터를 받아 저장하고 화면에 보여 주는 서버를 만듭니다.</div><div class="stack">NestJS · TypeScript · Vue<br>InfluxDB · MySQL · Redis</div></div>
+  <div class="cell"><div class="num">4</div><div class="title">배포와 운영</div><div class="lead">만든 시스템을 현장 서버에 배포하고 계속 운영합니다.</div><div class="stack">Docker Compose · Nginx<br>GitHub Actions · Linux</div></div>
+</div>
+<script>if (location.search.includes('dark')) document.documentElement.dataset.theme = 'dark';</script>
+</body>
+</html>
