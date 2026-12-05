@@ -99,5 +99,5 @@ I'm a software engineer based in Ulsan, South Korea. I build predictive-maintena
 
 - 포트폴리오: [jaemin-portfolio.vercel.app](https://jaemin-portfolio.vercel.app/)
 - 블로그: [hello-jaemin.tistory.com](https://hello-jaemin.tistory.com)
-- LinkedIn: [in/jaemin-han-23093b305](https://www.linkedin.com/in/jaemin-han-23093b305/)
+- LinkedIn: [in/hanjaemin-kr](https://www.linkedin.com/in/hanjaemin-kr/)
 - 메일: [hanjaemin.mail@gmail.com](mailto:hanjaemin.mail@gmail.com)
