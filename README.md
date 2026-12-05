@@ -36,7 +36,7 @@ I'm a software engineer based in Ulsan, South Korea. I build predictive-maintena
 
 <!-- 아래 구간은 scripts/update-oss.mjs 가 공개 PR을 읽어 자동으로 다시 씁니다. 손으로 고치지 않습니다. -->
 <!-- OSS:START -->
-지금까지 6개 프로젝트에 공개 PR 10건을 보냈습니다. 6건이 병합됐고 4건은 진행 중입니다.
+지금까지 7개 프로젝트에 공개 PR 11건을 보냈습니다. 6건이 병합됐고 5건은 진행 중입니다.
 
 **[eclipse-basyx/basyx-aas-web-ui](https://github.com/eclipse-basyx/basyx-aas-web-ui)** · Industry 4.0 자산관리쉘(AAS) 웹 UI
 - 엔드포인트가 여러 개인 AAS 디스크립터에서, 설정한 저장소와 맞는 엔드포인트를 먼저 쓰도록 수정 [#1590](https://github.com/eclipse-basyx/basyx-aas-web-ui/pull/1590)
@@ -53,6 +53,9 @@ I'm a software engineer based in Ulsan, South Korea. I build predictive-maintena
 **[grafana/grafana](https://github.com/grafana/grafana)** · 모니터링·시각화 플랫폼
 - 필드 계산 변환에서, 계산에 쓰이지 않은 쿼리의 결과가 사라지던 문제 수정 [#139038](https://github.com/grafana/grafana/pull/139038) · 진행 중
 - Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서 게이지 자동 범위가 어긋나던 문제 수정 [#137544](https://github.com/grafana/grafana/pull/137544) · 진행 중
+
+**[vega/vega](https://github.com/vega/vega)**
+- Fix placement of rotated mark labels [#4438](https://github.com/vega/vega/pull/4438) · 진행 중
 
 **[influxdata/influxdb-client-python](https://github.com/influxdata/influxdb-client-python)** · InfluxDB Python 클라이언트
 - 클라이언트를 import하기만 해도 NumPy가 함께 로드되던 문제 수정 [#740](https://github.com/influxdata/influxdb-client-python/pull/740) · 진행 중
