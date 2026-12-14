@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 183" width="996" height="274.5" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<title>Grafana #137544 · Delta 테스트 데이터</title>
+<desc>증가량이 1,000과 2,000일 때 공유 범위의 최댓값에 따른 게이지 차이</desc>
+<rect x=".5" y=".5" width="663" height="182" rx="9" fill="#101923" stroke="#344457"/>
+<g fill="#f3f6f9" font-weight="600" font-size="18">
+ <text x="22" y="32">Delta</text>
+ <text x="254" y="32">자동 범위</text>
+ <text x="460" y="32">최댓값 지정</text>
+</g>
+<g font-size="16" fill="#b0c4da">
+ <text x="22" y="56">PR 테스트 데이터</text>
+ <text x="254" y="56">0 – 2,000</text>
+ <text x="460" y="56">0 – 4,000</text>
+</g>
+<path stroke="#334456" d="M22 73H642"/>
+<g transform="translate(0,103)">
+ <text y="6" x="22" font-size="19" fill="#e3eaf1">Requests</text>
+ <text y="6" x="218" text-anchor="end" font-size="20" font-weight="600" fill="#86baff">+1,000</text>
+ <g transform="translate(254,-9)">
+ <rect width="182" height="18" rx="3" fill="#304056"/>
+ <rect width="91" height="18" rx="3" fill="#86baff"/>
+ <path d="M45.5 0v18 M91 0v18 M136.5 0v18" stroke="#101923" stroke-opacity=".65"/>
+ </g><g transform="translate(460,-9)">
+ <rect width="182" height="18" rx="3" fill="#304056"/>
+ <rect width="45.5" height="18" rx="3" fill="#86baff"/>
+ <path d="M45.5 0v18 M91 0v18 M136.5 0v18" stroke="#101923" stroke-opacity=".65"/>
+ </g>
+ </g><g transform="translate(0,147)">
+ <text y="6" x="22" font-size="19" fill="#e3eaf1">Jobs</text>
+ <text y="6" x="218" text-anchor="end" font-size="20" font-weight="600" fill="#5ee0c0">+2,000</text>
+ <g transform="translate(254,-9)">
+ <rect width="182" height="18" rx="3" fill="#304056"/>
+ <rect width="182" height="18" rx="3" fill="#5ee0c0"/>
+ <path d="M45.5 0v18 M91 0v18 M136.5 0v18" stroke="#101923" stroke-opacity=".65"/>
+ </g><g transform="translate(460,-9)">
+ <rect width="182" height="18" rx="3" fill="#304056"/>
+ <rect width="91" height="18" rx="3" fill="#5ee0c0"/>
+ <path d="M45.5 0v18 M91 0v18 M136.5 0v18" stroke="#101923" stroke-opacity=".65"/>
+ </g>
+ </g>
+</svg>
