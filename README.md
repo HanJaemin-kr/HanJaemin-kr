@@ -1,8 +1,8 @@
 ## 한재민 · Software Engineer
 
-제조 현장에서 쓰는 데이터 플랫폼과 관제 시스템을 만드는 백엔드 개발자입니다. 센서 데이터를 받는 수집 서버부터 조회 API, 관제 화면, 배포와 운영까지 개발합니다.
+제조 현장에서 쓰는 데이터 플랫폼과 관제 시스템을 만드는 소프트웨어 엔지니어입니다. 센서 데이터를 받는 수집 서버부터 조회 API, 관제 화면, 배포와 운영까지 개발합니다.
 
-Backend engineer building data platforms and monitoring systems for manufacturing sites: sensor ingestion, query APIs, and operator dashboards. I send fixes upstream to the tools I work with, including Grafana, node-influx, and Eclipse BaSyx.
+Software engineer building data platforms and monitoring systems for manufacturing sites: sensor ingestion, query APIs, and operator dashboards. I send fixes upstream to the tools I work with, including Grafana, node-influx, and Eclipse BaSyx.
 
 [포트폴리오](https://jaemin-portfolio.vercel.app/) · [블로그](https://hello-jaemin.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/hanjaemin-kr/) · [이메일](mailto:hanjaemin.mail@gmail.com)
 
