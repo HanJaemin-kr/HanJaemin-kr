@@ -1,45 +1,22 @@
 ## 한재민 · Software Engineer
 
-제조 현장에서 쓰는 데이터 플랫폼과 관제 시스템을 만드는 소프트웨어 엔지니어입니다. 센서 데이터를 받는 수집 서버부터 조회 API, 관제 화면, 배포와 운영까지 개발합니다.
+제조 현장에서 설비 상태와 이상 징후를 확인하는 소프트웨어를 만듭니다. 석사 과정에서 진동 신호를 연구했고, 지금은 센서 데이터 수집부터 관제 화면 개발, 현장 설치와 운영까지 맡고 있습니다.
 
-Software engineer building data platforms and monitoring systems for manufacturing sites: sensor ingestion, query APIs, and operator dashboards. I send fixes upstream to the tools I work with, including Grafana, node-influx, and Eclipse BaSyx.
+I build and operate monitoring systems for manufacturing equipment. My work spans vibration analysis, backend services, operator dashboards and on-site deployment.
 
-[포트폴리오](https://jaemin-portfolio.vercel.app/) · [블로그](https://hello-jaemin.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/hanjaemin-kr/) · [이메일](mailto:hanjaemin.mail@gmail.com)
+[포트폴리오](https://jaemin-portfolio.vercel.app/) · [경력](https://jaemin-portfolio.vercel.app/#career) · [기술 블로그](https://hello-jaemin.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/hanjaemin-kr/) · [이메일](mailto:hanjaemin.mail@gmail.com)
 
-### 하는 일
+### 대표 프로젝트
 
-- **데이터 수집** · 설비 센서 데이터를 받아 저장하는 수집 서버를 NestJS로 개발합니다.
-- **조회 API** · 실시간 값은 Redis, 장기 추세는 InfluxDB에서 읽도록 저장소와 조회 경로를 설계합니다.
-- **관제 화면** · 설비 상태, 추세 차트, 알림을 보여 주는 화면을 Vue로 만듭니다.
-- **진단 연동** · 연구팀과 함께 설비 이상 진단 모델을 개발하고, 학습 데이터 도구와 진단 요청 API를 맡습니다.
-- **배포와 운영** · Docker Compose와 GitHub Actions로 배포하고, Linux 서버에서 서비스를 운영합니다.
-
-프로젝트별 내용은 [포트폴리오](https://jaemin-portfolio.vercel.app/#projects)에 정리했습니다.
-
-### 기술
-
-- **백엔드** · TypeScript, NestJS, Node.js, Python
-- **데이터** · InfluxDB, MySQL, Redis
-- **프런트엔드** · Vue.js, ECharts
-- **인프라** · Docker, Nginx, GitHub Actions, Linux
-- **분석** · PyTorch, FFT·포락 스펙트럼 같은 진동 신호 분석
-
-### 개발 방식
-
-- 느리다는 말이 나오면 구간별로 시간을 먼저 재고, 가장 오래 걸리는 곳부터 고칩니다.
-- 쓰는 오픈소스에서 버그를 만나면 원인을 재현해 원 저장소에 수정 PR을 보냅니다.
-- 시스템끼리 주고받는 데이터 형식과, 방법을 고른 이유를 문서로 남깁니다.
-
-### 개인 프로젝트
-
-- [**node-red-contrib-vibration**](https://github.com/HanJaemin-kr/node-red-contrib-vibration) · Node-RED에서 진동의 크기와 주요 주파수를 분석하는 노드 패키지입니다. npm에 공개했습니다.
-- [**worklog**](https://jaemin-portfolio.vercel.app/projects/worklog-dashboard#project-demo) · 대화로 할 일과 마감을 기록하는 업무 보드입니다. 작업 기록은 [개인 위키](https://jaemin-portfolio.vercel.app/projects/ai-work-knowledge-system)로 이어집니다.
-- [**PredicTrade**](https://jaemin-portfolio.vercel.app/projects/ai-algorithmic-trading-platform#project-demo) · 매매를 복기할 때 AI 모델마다 같은 차트를 어떻게 해석했는지 비교합니다.
-- [**In-season**](https://jaemin-portfolio.vercel.app/projects/in-season#project-demo) · 가고 싶은 축제와 팝업을 저장해 두면 곧 끝나는 행사부터 보여 줍니다.
+- [**제조 설비 모니터링·관제 플랫폼**](https://jaemin-portfolio.vercel.app/projects/industrial-equipment-monitoring-platform) · 센서 수집 서버와 추세 조회 API, 관제 화면을 개발하고 현장 설치와 장애 대응에 참여했습니다. [짧은 진동 변화를 놓치지 않는 조회 방식](https://jaemin-portfolio.vercel.app/projects/industrial-equipment-monitoring-platform#case-storage-tiering)
+- [**공작기계 진동 기반 공구 이상 진단**](https://jaemin-portfolio.vercel.app/projects/machine-tool-ai-diagnostics#case-training-data) · 연구팀과 PLC 기록을 분석해 실제 절삭 구간을 구분했습니다. 같은 공구의 진동을 비교하고 구간에 라벨을 붙이는 도구를 만들어 팀에 배포했습니다.
+- [**node-red-contrib-vibration**](https://github.com/HanJaemin-kr/node-red-contrib-vibration) · Node-RED용 진동 분석 패키지를 개발하고 유지보수합니다. [Docker Compose 예제](https://github.com/HanJaemin-kr/node-red-contrib-vibration/pull/30)로 가상 펌프의 진동을 분석하고 Grafana에서 추세를 확인할 수 있습니다. [npm](https://www.npmjs.com/package/node-red-contrib-vibration) · [다축 센서 입력 코드 리뷰](https://github.com/HanJaemin-kr/node-red-contrib-vibration/pull/76#pullrequestreview-6531093073)
 
 ### 오픈 소스 기여
 
-[Grafana](https://github.com/grafana/grafana/pull/137544) · [node-influx](https://github.com/node-influx/node-influx/pull/789) · [Eclipse BaSyx](https://github.com/eclipse-basyx/basyx-aas-web-ui/pull/1590)
+- [**Eclipse BaSyx Java SDK**](https://github.com/eclipse-basyx/basyx-java-server-sdk/pull/1123) · MongoDB에서 다음 페이지를 요청하면 첫 페이지가 반복되던 커서 오류를 수정하고 회귀 테스트를 추가했습니다.
+- [**node-influx**](https://github.com/node-influx/node-influx/pull/789) · 연결 확인 요청에서 서버의 기본 경로가 빠지던 문제를 수정했습니다. [v5.13.0 변경 내역](https://github.com/node-influx/node-influx/compare/v5.12.0...v5.13.0)
+- [**Grafana**](https://github.com/grafana/grafana/pull/137544) · 합계 등 계산 결과가 원본 데이터의 범위를 벗어날 때 게이지의 자동 표시 범위가 어긋나는 문제를 수정했습니다.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
@@ -99,6 +76,34 @@ Software engineer building data platforms and monitoring systems for manufacturi
 - 울산대학교 전기전자컴퓨터공학 석사 · 2025
 - 울산대학교 IT융합학부 학사 · 2023
 
-석사 과정에서 공작기계의 회전 속도가 달라져도 진동 신호를 비교할 수 있는 방법을 연구했습니다. 베어링 결함 검출 연구는 학술대회에서 제1저자로 발표했습니다.
+석사 과정에서 회전 속도가 달라도 공작기계의 진동 신호를 비교할 수 있는 방법을 연구했습니다. 베어링 결함 검출 연구는 학술대회에서 제1저자로 발표했습니다.
 
-[석사 논문과 학술대회 발표](https://jaemin-portfolio.vercel.app/publications) · [개발 노트](https://github.com/HanJaemin-kr/dev-archive)
+[석사 논문과 학술대회 발표](https://jaemin-portfolio.vercel.app/publications) · [모델별 검증 결과](https://jaemin-portfolio.vercel.app/publications#thesis-validation) · [개발 노트](https://github.com/HanJaemin-kr/dev-archive)
+
+<details>
+<summary>사용 기술과 개발 방식</summary>
+
+### 기술
+
+- **백엔드** · TypeScript, NestJS, Node.js, Python
+- **데이터** · InfluxDB, MySQL, Redis
+- **프런트엔드** · Vue.js, ECharts
+- **인프라** · Docker, Nginx, GitHub Actions, Linux
+- **분석** · PyTorch, FFT·포락 스펙트럼 같은 진동 신호 분석
+
+### 개발 방식
+
+- 느리다는 말이 나오면 구간별로 시간을 먼저 재고, 가장 오래 걸리는 곳부터 고칩니다.
+- 쓰는 오픈소스에서 버그를 만나면 원인을 재현해 원 저장소에 수정 PR을 보냅니다.
+- 시스템끼리 주고받는 데이터 형식과, 방법을 고른 이유를 문서로 남깁니다.
+
+</details>
+
+<details>
+<summary>개인 프로젝트 더 보기</summary>
+
+- [**worklog**](https://jaemin-portfolio.vercel.app/projects/worklog-dashboard#project-demo) · 대화로 할 일과 마감을 기록하는 업무 보드입니다. 작업 기록은 [개인 위키](https://jaemin-portfolio.vercel.app/projects/ai-work-knowledge-system)로 이어집니다.
+- [**PredicTrade**](https://jaemin-portfolio.vercel.app/projects/ai-algorithmic-trading-platform#project-demo) · 매매를 복기할 때 AI 모델마다 같은 차트를 어떻게 해석했는지 비교합니다.
+- [**In-season**](https://jaemin-portfolio.vercel.app/projects/in-season#project-demo) · 가고 싶은 축제와 팝업을 저장해 두면 곧 끝나는 행사부터 보여 줍니다.
+
+</details>
