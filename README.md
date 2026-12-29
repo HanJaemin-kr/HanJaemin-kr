@@ -10,7 +10,7 @@ I build and operate monitoring systems for manufacturing equipment. My work span
 
 - [**제조 설비 모니터링·관제 플랫폼**](https://jaemin-portfolio.vercel.app/projects/industrial-equipment-monitoring-platform) · 센서 수집 서버와 추세 조회 API, 관제 화면을 개발하고 현장 설치와 장애 대응에 참여했습니다. [짧은 진동 변화를 놓치지 않는 조회 방식](https://jaemin-portfolio.vercel.app/projects/industrial-equipment-monitoring-platform#case-storage-tiering)
 - [**공작기계 진동 기반 공구 이상 진단**](https://jaemin-portfolio.vercel.app/projects/machine-tool-ai-diagnostics#case-training-data) · 연구팀과 PLC 기록을 분석해 실제 절삭 구간을 구분했습니다. 같은 공구의 진동을 비교하고 구간에 라벨을 붙이는 도구를 만들어 팀에 배포했습니다.
-- [**node-red-contrib-vibration**](https://github.com/HanJaemin-kr/node-red-contrib-vibration) · Node-RED용 진동 분석 패키지를 개발하고 유지보수합니다. [Docker Compose 예제](https://github.com/HanJaemin-kr/node-red-contrib-vibration/pull/30)로 가상 펌프의 진동을 분석하고 Grafana에서 추세를 확인할 수 있습니다. [npm](https://www.npmjs.com/package/node-red-contrib-vibration) · [다축 센서 입력 코드 리뷰](https://github.com/HanJaemin-kr/node-red-contrib-vibration/pull/76#pullrequestreview-6531093073)
+- [**node-red-contrib-vibration**](https://github.com/HanJaemin-kr/node-red-contrib-vibration) · Node-RED용 진동 분석 패키지를 개발하고 유지보수합니다. [Docker Compose 예제](https://github.com/HanJaemin-kr/node-red-contrib-vibration/pull/30)로 가상 펌프의 진동을 분석하고 Grafana에서 추세를 확인할 수 있습니다. [npm](https://www.npmjs.com/package/node-red-contrib-vibration)
 
 ### 오픈 소스 기여
 
