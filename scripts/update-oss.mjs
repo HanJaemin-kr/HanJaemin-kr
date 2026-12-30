@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 const user = process.env.GH_USER || 'HanJaemin-kr';
 if (!/^[a-z0-9-]+$/i.test(user)) throw new Error('Invalid GH_USER');
 const excluded = ['Team-MeU', 'FocuStudy', 'uiai-lab', 'Ulsan-Industrial-AI-Lab'];
+const omittedIssueIds = new Set([6479777739]); // GitHub issue IDs stay the same when a PR is merged.
 const query = ['is:public', 'is:pr', 'author:' + user, '-user:' + user,
   ...excluded.map(name => '-org:' + name), 'archived:false'].join(' ');
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'profile-readme-updater' };
@@ -27,6 +28,7 @@ for (let page = 1; page <= 10; page++) {
     throw new Error('Incomplete PR search; README left unchanged');
   }
   for (const pr of data.items) {
+    if (omittedIssueIds.has(pr.id)) continue;
     const name = pr.repository_url?.replace(/^https:\/\/api\.github\.com\/repos\//, '');
     if (!validName.test(name || '') || !Number.isSafeInteger(pr.number) || !pr.pull_request) {
       throw new Error('Unexpected PR payload; README left unchanged');
@@ -51,7 +53,6 @@ const labels = {
   'influxdata/influxdb-client-python': 'InfluxDB Python 클라이언트',
   'grafana/grafana': '모니터링·시각화 플랫폼',
   'grafana/plugin-tools': 'Grafana 플러그인 개발 도구',
-  'tradingview/lightweight-charts': '금융 차트 라이브러리',
   'vega/vega': '선언형 시각화 문법',
   'node-red/node-red': '흐름 기반 IoT 개발 도구',
   'influxdata/influxdb-client-js': 'InfluxDB JavaScript 클라이언트',
@@ -74,7 +75,6 @@ const summaries = {
   'grafana/grafana#139038': '필드 계산 변환에서, 계산에 쓰이지 않은 쿼리의 결과가 사라지던 문제 수정',
   'grafana/grafana#137544': 'Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서 게이지 자동 범위가 어긋나던 문제 수정',
   'influxdata/influxdb-client-python#740': '클라이언트를 import하기만 해도 NumPy가 함께 로드되던 문제 수정',
-  'tradingview/lightweight-charts#2222': '시간축의 사용자 정의 라벨이 서로 겹쳐 그려지던 문제 수정',
 };
 const pending = { Open: '진행 중', Draft: '초안' };
 
@@ -91,11 +91,11 @@ for (const group of groups.values()) group.stars = (await get('/repos/' + group.
 // Repositories with a merged PR come first; within each half, the better-known project comes first.
 const ordered = [...groups.values()].sort((a, b) => (mergedIn(b) > 0) - (mergedIn(a) > 0) || b.stars - a.stars);
 
-const sent = '지금까지 ' + ordered.length + '개 프로젝트에 공개 PR ' + prs.length + '건을 보냈';
+const sent = ordered.length + '개 프로젝트에 보낸 PR ' + prs.length + '건';
 const lead = !prs.length ? '아직 표시할 공개 오픈소스 PR이 없습니다.'
-  : !open ? sent + '고, 모두 병합됐습니다.'
-    : !merged ? sent + '습니다. 모두 진행 중입니다.'
-      : sent + '습니다. ' + merged + '건이 병합됐고 ' + open + '건은 진행 중입니다.';
+  : !open ? sent + '이 모두 병합됐습니다.'
+    : !merged ? sent + '이 모두 진행 중입니다.'
+      : sent + ' 중 ' + merged + '건이 병합됐고 ' + open + '건은 진행 중입니다.';
 const oss = [lead];
 for (const group of ordered) {
   const url = 'https://github.com/' + group.name;

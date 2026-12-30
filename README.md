@@ -28,7 +28,7 @@ I build and operate monitoring systems for manufacturing equipment. My work span
 
 <!-- 아래 구간은 scripts/update-oss.mjs 가 공개 PR을 읽어 자동으로 다시 씁니다. 손으로 고치지 않습니다. -->
 <!-- OSS:START -->
-지금까지 10개 프로젝트에 공개 PR 17건을 보냈습니다. 10건이 병합됐고 7건은 진행 중입니다.
+9개 프로젝트에 보낸 PR 16건 중 10건이 병합됐고 6건은 진행 중입니다.
 
 **[grafana/grafana](https://github.com/grafana/grafana)** · 모니터링·시각화 플랫폼
 - Delta, Sum처럼 결과가 원본 범위를 벗어나는 계산에서 게이지 자동 범위가 어긋나던 문제 수정 [#137544](https://github.com/grafana/grafana/pull/137544)
@@ -57,9 +57,6 @@ I build and operate monitoring systems for manufacturing equipment. My work span
 
 **[node-red/node-red](https://github.com/node-red/node-red)** · 흐름 기반 IoT 개발 도구
 - Delay 노드에서 전송 속도를 바꾼 뒤 토픽별 대기열이 비면 전송이 멈추던 문제 수정 [#6210](https://github.com/node-red/node-red/pull/6210) · 진행 중
-
-**[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** · 금융 차트 라이브러리
-- 시간축의 사용자 정의 라벨이 서로 겹쳐 그려지던 문제 수정 [#2222](https://github.com/tradingview/lightweight-charts/pull/2222) · 진행 중
 
 **[influxdata/influxdb-client-python](https://github.com/influxdata/influxdb-client-python)** · InfluxDB Python 클라이언트
 - 클라이언트를 import하기만 해도 NumPy가 함께 로드되던 문제 수정 [#740](https://github.com/influxdata/influxdb-client-python/pull/740) · 진행 중
